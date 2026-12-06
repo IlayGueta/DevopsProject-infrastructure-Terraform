@@ -1,0 +1,5 @@
+﻿# Replace the documentation address with your current public IPv4 address.
+allowed_ipv4_cidr    = "203.0.113.10/32"
+aws_region           = "eu-north-1"
+instance_type        = "t3.micro"
+ssh_private_key_path = "~/.ssh/devops-builder"
